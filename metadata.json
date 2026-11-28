@@ -1,0 +1,6 @@
+{
+  "name": "Bloomify — Flowers & Personalized Gifts Bangladesh",
+  "description": "Make Every Moment Bloom. Bangladesh's serene online gifting boutique for fresh flowers, artisanal chocolates, perfumes, jewelry, and custom gift boxes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
